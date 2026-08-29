@@ -1,4 +1,4 @@
-# FCSC 2025 L'étape perdue
+# FCSC 2026 L'étape perdue
 
 Le programme qui vous est fourni réalise des opérations sur un signal IQ vous permettant d’isoler une information qui, j’en suis sûr, vous intéresse.
 
